@@ -6,7 +6,7 @@ set -e && cd `pwd`
 if npm view "$npm_package_name@$npm_package_version" version > /dev/null 2>&1; then
   echo "[bump] $npm_package_version already published, skipping publish + tag"
 else
-  npm publish --tag latest
+  npm publish --registry https://registry.npmjs.org/ --tag latest
   git tag $npm_package_version
   git push origin --tags
 fi

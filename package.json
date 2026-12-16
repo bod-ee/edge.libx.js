@@ -1,6 +1,10 @@
 {
   "name": "edge.libx.js",
   "version": "0.7.7",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bod-ee/edge.libx.js.git"
+  },
   "main": "build/main.js",
   "license": "MIT",
   "author": "Elya Livshitz",
